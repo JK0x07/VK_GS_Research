@@ -1,3 +1,4 @@
+# dir
 bin_x64/
 build/
 _bin/
@@ -6,3 +7,51 @@ _autogen/
 _benchmark*/
 _downloaded_resources/
 generated/
+
+# CMake cache
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+Makefile
+*.ninja
+*.ninja.*
+
+# IDE
+.vs/
+.idea/
+*.user
+*.vcxproj*
+*.sln
+
+# obj/libs/binaries
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exe
+
+# precompiled headers
+*.gch
+*.pch
+
+# deps downloaded by CMake
+/_deps/
+/external/
+/third_party/
+
+# shaders compiled output (保留源码 *.vert/*.frag 等)
+shaders/**/bin/
+*.spv
+*.cache
+
+# archives
+*.zip
+*.7z
+*.tar
+*.gz
